@@ -1,0 +1,44 @@
+name: LAC
+main: de.secretcraft.lac.LACPlugin
+version: 2.0
+author: SC Leviorsky
+website: https://www.secretcraft.de
+description: LevisAnvilCheckup
+
+commands:
+  lac:
+    description: LAC Steuerbefehl
+    usage: /lac <add|remove|check|list|reload|enchants|itemflags|help>
+    permission: lac.help
+    aliases: [lbc]
+permissions:
+  lac.admin:
+    default: op
+    description: Erlaubt Verwaltung (add/remove/reload)
+  lac.check:
+    default: true
+    description: Erlaubt /lac check
+  lac.enchants:
+    default: true
+    description: Erlaubt /lac enchants
+  lac.itemflags:
+    default: true
+    description: Erlaubt /lac itemflags
+  lac.help:
+    default: true
+    description: Erlaubt /lac help
+  lac.bypass.anvil:
+    default: false
+    description: Ignoriere Amboss-Sperren
+  lac.bypass.smithing:
+    default: false
+    description: Ignoriere Schmiedetisch-Sperren
+  lac.bypass.grindstone:
+    default: false
+    description: Ignoriere Schleifstein-Sperren
+  lac.bypass.place:
+    default: false
+    description: Ignoriere Platzier-Sperren
+  lac.bypass.consume:
+    default: false
+    description: Ignoriere Konsum-Sperren

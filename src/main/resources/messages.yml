@@ -1,0 +1,46 @@
+# ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+# ┃ LAC – Messages                                                      ┃
+# ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+prefix: "&7[&6S&2C&eLAC&7] "
+
+no-perm: "&cDazu hast du keine Rechte."
+only-player: "&cDieser Befehl ist nur im Spiel nutzbar."
+no-item-in-hand: "&cDu hältst kein Item in der Hand."
+reloaded: "&aKonfiguration neu geladen."
+not-found: "&eKein passender Eintrag gefunden."
+already-exists: "&eEintrag existiert bereits."
+removed: "&aEinträge für dieses Item entfernt."
+
+added-gui: "&aItem für Amboss/Schmiedetisch/Schleifstein gesperrt."
+added-place: "&aPlatzieren dieses Items gesperrt."
+added-consume: "&aEssen/Trinken für dieses Item gesperrt."
+
+blocked-anvil: "&cDieses Item ist im Amboss gesperrt."
+blocked-smithing: "&cDieses Item ist am Schmiedetisch gesperrt."
+blocked-grindstone: "&cDieses Item ist am Schleifstein gesperrt."
+blocked-place: "&cDieses Item darf nicht platziert werden."
+blocked-consume: "&cDieses Item darf nicht konsumiert werden."
+
+check-header: "&ePrüfung für &f{material}&7 / &f{display}"
+check-gui: "&7GUI-Sperren:&f Anvil=&c{anvil}&7, Smithing=&c{smithing}&7, Grindstone=&c{grind}"
+check-place: "&7Aktionen:&f Place=&c{place}&7, Consume=&c{consume}"
+check-added: "&7Hinzugefügt von: &f{by}&7 am &f{at}"
+
+enchants-header: "&eVerzauberungen:"
+enchants-line: "&7- &f{de}&7 &8(Stufe {lvl})"
+
+itemflags-header: "&eItemFlags:"
+itemflags-line: "&7- &f{flag}"
+
+help-header: "&eLAC Hilfe – Befehle und Nutzung:"
+help-lines:
+  - "&7/lac add &f<name|lore|both|type>&8 – &fSperrt Amboss/Schmiedetisch/Schleifstein"
+  - "&7/lac add place &f<name|lore|both|type>&8 – &fVerbietet Platzieren"
+  - "&7/lac add consume &f<name|lore|both>&8 – &fVerbietet Essen/Trinken"
+  - "&7/lac remove&8 – &fEntfernt alle Sperren fürs Hand‑Item"
+  - "&7/lac check&8 – &fZeigt Sperren für das Hand‑Item"
+  - "&7/lac enchants&8 – &fListet Verzauberungen (deutsch)"
+  - "&7/lac itemflags&8 – &fListet ItemFlags"
+  - "&7/lac list&8 – &fListet alle gespeicherten Einträge"
+  - "&7/lac reload&8 – &fLädt die Konfiguration neu"
+check-summary: "&7[Zusammenfassung]&r Anvil:&e {anvil}&7 | Smithing:&e {smithing}&7 | Grindstone:&e {grind}&7 | Place:&e {place}&7 | Consume:&e {consume}"

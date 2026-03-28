@@ -1,0 +1,38 @@
+# ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+# ┃ LAC – LevisAnvilCheckup                                            ┃
+# ┃ Konfiguration                                                       ┃
+# ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+#
+# Kurzanleitung:
+#  - /lac add <name|lore|both|type>         → Sperrt Amboss/Schmiedetisch/Schleifstein für das Hand‑Item
+#  - /lac add place <name|lore|both|type>   → Verbietet das Platzieren
+#  - /lac add consume <name|lore|both>      → Verbietet Essen/Trinken
+#  - /lac remove                            → Entfernt ALLE Sperren für das Hand‑Item
+#  - /lac check                             → Zeigt, wofür das Hand‑Item gesperrt ist
+#  - /lac enchants                          → Listet (ggf. versteckte) Verzauberungen auf (deutsch)
+#  - /lac itemflags                         → Listet ItemFlags auf
+#  - /lac list                              → Zählt/listet alle Einträge
+#  - /lac help                              → Kurzhilfe
+#  - /lac reload                            → Lädt alle Konfigs neu
+#
+# Scopes/Filter beim Hinzufügen:
+#  - type  → Nur Material (am ungenauesten; für generelle Sperren)
+#  - name  → Nur Anzeigename (erste Zeile)
+#  - lore  → Nur erste Lore-Zeile
+#  - both  → Name + erste Lore-Zeile (empfohlen für höchste Genauigkeit)
+#
+# Wichtig:
+#  - GUIs (Anvil/Smithing/Grindstone) werden beim Hinzufügen immer gemeinsam gesperrt.
+#  - Alle Texte können in messages.yml angepasst werden (Farbcodes mit &).
+#  - materials.yml speichert jeden Eintrag als “Snapshot” (Material + optional Name/Lore).
+#
+# Permissions (auch in plugin.yml hinterlegt):
+#  - lac.admin, lac.check, lac.enchants, lac.itemflags, lac.help
+#  - lac.bypass.anvil, lac.bypass.smithing, lac.bypass.grindstone, lac.bypass.place, lac.bypass.consume
+#
+exclude-worlds: []                 # z.B.: ["world_nether","build"]
+close-inventory-on-block: true     # GUI nach Block schließen?
+prefix: "&7[&6S&2C&eLAC&7] "       # Chat-Prefix (Farbcodes mit &)
+messages-file: "messages.yml"      # Datei für Texte
+materials-file: "materials.yml"    # Datei für Item-Snapshots
+debug: false
